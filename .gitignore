@@ -1,0 +1,10 @@
+node_modules/
+data/*
+dist/
+client/dist/
+server/dist/
+*.db
+*.db-bak-*
+!data/sample-backup.db
+.env
+.DS_Store
